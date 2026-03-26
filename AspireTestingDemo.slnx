@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path="Directory.Packages.props" />
+    <File Path="global.json" />
+  </Folder>
+  <Project Path="AspireTestingDemo.Api/AspireTestingDemo.Api.csproj" />
+  <Project Path="AspireTestingDemo.AppHost/AspireTestingDemo.AppHost.csproj" />
+  <Project Path="AspireTestingDemo.Infrastructure/AspireTestingDemo.Infrastructure.csproj" Id="2680b516-b1af-4c3c-8a3f-b5f0c346b8b4" />
+  <Project Path="AspireTestingDemo.IntegrationTests/AspireTestingDemo.IntegrationTests.csproj" Id="975a8d46-0b9b-4ab9-8a6c-1cdf73b5d2b0" />
+  <Project Path="AspireTestingDemo.ServiceDefaults/AspireTestingDemo.ServiceDefaults.csproj" />
+</Solution>
